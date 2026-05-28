@@ -1,0 +1,379 @@
+{
+  "students": [
+    {
+      "id": "stud-101",
+      "name": "Alex Carter",
+      "rollNumber": "PHY-2026-001"
+    },
+    {
+      "id": "stud-102",
+      "name": "Priya Sharma",
+      "rollNumber": "PHY-2026-002"
+    },
+    {
+      "id": "stud-103",
+      "name": "Raj Patel",
+      "rollNumber": "PHY-2026-003"
+    },
+    {
+      "id": "stud-104",
+      "name": "Aisha Diallo",
+      "rollNumber": "PHY-2026-004"
+    },
+    {
+      "id": "stud-269081",
+      "name": "Raji",
+      "rollNumber": "09"
+    }
+  ],
+  "answerKeys": [
+    {
+      "id": "key-1",
+      "examName": "AI & Neural Networks Midterm",
+      "subject": "Computer Science",
+      "createdAt": "2026-05-22T15:20:31.605Z",
+      "questions": [
+        {
+          "number": 1,
+          "question": "Explain deep learning and how it differs from traditional machine learning.",
+          "idealAnswer": "Deep learning is a subset of machine learning based on artificial neural networks with multiple layers (deep neural networks). The core difference is that deep learning models automatically extract features and representations from raw data, bypassing manual feature engineering, whereas traditional machine learning relies on handcrafted features designed by humans.",
+          "maxMarks": 5
+        },
+        {
+          "number": 2,
+          "question": "What is overfitting in machine learning and how is it prevented?",
+          "idealAnswer": "Overfitting occurs when a machine learning model learns the training data, including the noise and details, too well, such that it performs poorly on unseen validation data. It can be prevented using techniques like regularization (L1/L2), dropout in neural networks, cross-validation, simplifying the model, or using early stopping.",
+          "maxMarks": 5
+        },
+        {
+          "number": 3,
+          "question": "Define Backpropagation and describe its function in neural networks.",
+          "idealAnswer": "Backpropagation is short for 'backward propagation of errors.' It is an algorithm used in training neural networks to calculate the gradient of the loss function with respect to the network's weights. It propagates the error from the output layer backwards through the layers to update weights via gradient descent, enabling learning.",
+          "maxMarks": 5
+        }
+      ]
+    },
+    {
+      "id": "key-2",
+      "examName": "Introductory Physics",
+      "subject": "Physics",
+      "createdAt": "2026-05-25T15:20:31.605Z",
+      "questions": [
+        {
+          "number": 1,
+          "question": "State Newton's Second Law of Motion and provide its formula.",
+          "idealAnswer": "Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. The standard mathematical formula is F = ma (Force equals mass times acceleration).",
+          "maxMarks": 5
+        },
+        {
+          "number": 2,
+          "question": "Describe the conservation of energy principle.",
+          "idealAnswer": "The law of conservation of energy states that energy cannot be created or destroyed, only transformed from one form to another. The total energy in any closed system remains constant.",
+          "maxMarks": 5
+        }
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "eval-1779895269081",
+      "studentId": "stud-269081",
+      "studentName": "Raji",
+      "rollNumber": "09",
+      "examName": "AI & Neural Networks Midterm",
+      "subject": "Computer Science",
+      "answerKeyId": "key-1",
+      "totalScore": 6,
+      "maxScore": 15,
+      "grade": "F",
+      "aiConfidence": 94,
+      "questions": [
+        {
+          "questionNumber": 1,
+          "questionText": "Explain deep learning and how it differs from traditional machine learning.",
+          "idealAnswer": "Deep learning is a subset of machine learning based on artificial neural networks with multiple layers (deep neural networks). The core difference is that deep learning models automatically extract features and representations from raw data, bypassing manual feature engineering, whereas traditional machine learning relies on handcrafted features designed by humans.",
+          "studentAnswer": "This is my comprehensive explanation for Explain deep learning and how it differs from traditional machine learning. which outlines the main concepts like definitions, mathematical formulas and applications.",
+          "similarity": 45,
+          "marks": 2,
+          "maxMarks": 5,
+          "feedback": "Very brief explanation. Major conceptual components and descriptions were left out.",
+          "missingPoints": [
+            "comprehensive definition",
+            "supporting equations",
+            "detailed process step workflow"
+          ],
+          "confidence": 94
+        },
+        {
+          "questionNumber": 2,
+          "questionText": "What is overfitting in machine learning and how is it prevented?",
+          "idealAnswer": "Overfitting occurs when a machine learning model learns the training data, including the noise and details, too well, such that it performs poorly on unseen validation data. It can be prevented using techniques like regularization (L1/L2), dropout in neural networks, cross-validation, simplifying the model, or using early stopping.",
+          "studentAnswer": "This is my comprehensive explanation for What is overfitting in machine learning and how is it prevented? which outlines the main concepts like definitions, mathematical formulas and applications.",
+          "similarity": 45,
+          "marks": 2,
+          "maxMarks": 5,
+          "feedback": "Very brief explanation. Major conceptual components and descriptions were left out.",
+          "missingPoints": [
+            "comprehensive definition",
+            "supporting equations",
+            "detailed process step workflow"
+          ],
+          "confidence": 94
+        },
+        {
+          "questionNumber": 3,
+          "questionText": "Define Backpropagation and describe its function in neural networks.",
+          "idealAnswer": "Backpropagation is short for 'backward propagation of errors.' It is an algorithm used in training neural networks to calculate the gradient of the loss function with respect to the network's weights. It propagates the error from the output layer backwards through the layers to update weights via gradient descent, enabling learning.",
+          "studentAnswer": "This is my comprehensive explanation for Define Backpropagation and describe its function in neural networks. which outlines the main concepts like definitions, mathematical formulas and applications.",
+          "similarity": 45,
+          "marks": 2,
+          "maxMarks": 5,
+          "feedback": "Very brief explanation. Major conceptual components and descriptions were left out.",
+          "missingPoints": [
+            "comprehensive definition",
+            "supporting equations",
+            "detailed process step workflow"
+          ],
+          "confidence": 94
+        }
+      ],
+      "reviewed": false,
+      "createdAt": "2026-05-27T15:21:09.081Z",
+      "updatedAt": "2026-05-27T15:21:09.081Z"
+    },
+    {
+      "id": "eval-1",
+      "studentId": "stud-101",
+      "studentName": "Alex Carter",
+      "rollNumber": "PHY-2026-001",
+      "examName": "AI & Neural Networks Midterm",
+      "subject": "Computer Science",
+      "answerKeyId": "key-1",
+      "totalScore": 13,
+      "maxScore": 15,
+      "grade": "A",
+      "aiConfidence": 95,
+      "reviewed": true,
+      "teacherComments": "Excellent job. Clear understanding of deep learning and regularization. Slight formula structure missed on backprop but overall great work.",
+      "questions": [
+        {
+          "questionNumber": 1,
+          "questionText": "Explain deep learning and how it differs from traditional machine learning.",
+          "idealAnswer": "Deep learning is a subset of machine learning based on artificial neural networks with multiple layers (deep neural networks). The core difference is that deep learning models automatically extract features and representations from raw data, bypassing manual feature engineering, whereas traditional machine learning relies on handcrafted features designed by humans.",
+          "studentAnswer": "Deep learning is a deep neural network subset. Traditional machine learning requires engineers to manually craft features and tell the computer what to search for. Deep learning figures out features on its own directly from raw text or images, avoiding tedious hand-crafted representations.",
+          "similarity": 96,
+          "marks": 5,
+          "maxMarks": 5,
+          "feedback": "Perfect understanding of automatic feature extraction versus manual design.",
+          "missingPoints": [],
+          "confidence": 98
+        },
+        {
+          "questionNumber": 2,
+          "questionText": "What is overfitting in machine learning and how is it prevented?",
+          "idealAnswer": "Overfitting occurs when a machine learning model learns the training data, including the noise and details, too well, such that it performs poorly on unseen validation data. It can be prevented using techniques like regularization (L1/L2), dropout in neural networks, cross-validation, simplifying the model, or using early stopping.",
+          "studentAnswer": "Overfitting is when the model is super accurate on training files but fails on fresh real test data. It's because the model remembers noise too. We can fix it by adding Dropout, cross-validation, or keeping the model simpler.",
+          "similarity": 90,
+          "marks": 4.5,
+          "maxMarks": 5,
+          "feedback": "Great explanation of training drift and solid prevention ideas. Highly accurate.",
+          "missingPoints": [
+            "mentioning L1/L2 regularization explicitly"
+          ],
+          "confidence": 94
+        },
+        {
+          "questionNumber": 3,
+          "questionText": "Define Backpropagation and describe its function in neural networks.",
+          "idealAnswer": "Backpropagation is short for 'backward propagation of errors.' It is an algorithm used in training neural networks to calculate the gradient of the loss function with respect to the network's weights. It propagates the error from the output layer backwards through the layers to update weights via gradient descent, enabling learning.",
+          "studentAnswer": "Backprop is when error is passed back from the output node back to input node to adjust connection weights. It allows the network to learn and perfect itself with gradient descent.",
+          "similarity": 88,
+          "marks": 3.5,
+          "maxMarks": 5,
+          "feedback": "Good concise answer. Explains backpropagation and gradient descent well, but misses explicit definition of backpropagation calculating the loss function gradient.",
+          "missingPoints": [
+            "calculating gradient of the loss function explicitly"
+          ],
+          "confidence": 93
+        }
+      ],
+      "createdAt": "2026-05-27T15:20:31.606Z",
+      "updatedAt": "2026-05-27T15:20:31.606Z"
+    },
+    {
+      "id": "eval-2",
+      "studentId": "stud-102",
+      "studentName": "Priya Sharma",
+      "rollNumber": "PHY-2026-002",
+      "examName": "AI & Neural Networks Midterm",
+      "subject": "Computer Science",
+      "answerKeyId": "key-1",
+      "totalScore": 9,
+      "maxScore": 15,
+      "grade": "B",
+      "aiConfidence": 91,
+      "reviewed": false,
+      "teacherComments": "Priya has a basic grip but misses the deeper technical explanations. We need to work on feature engineering details and backprop math.",
+      "questions": [
+        {
+          "questionNumber": 1,
+          "questionText": "Explain deep learning and how it differs from traditional machine learning.",
+          "idealAnswer": "Deep learning is a subset of machine learning based on artificial neural networks with multiple layers (deep neural networks). The core difference is that deep learning models automatically extract features and representations from raw data, bypassing manual feature engineering, whereas traditional machine learning relies on handcrafted features designed by humans.",
+          "studentAnswer": "Deep learning is advanced machine learning with many network layers. Normal machine learning uses models like SVM or decision trees and is slower. Deep Learning calculates automatically.",
+          "similarity": 62,
+          "marks": 3,
+          "maxMarks": 5,
+          "feedback": "Mentioned layered structure. Missing the core concept of feature extraction versus manual handcrafted features.",
+          "missingPoints": [
+            "manual feature engineering",
+            "automatic representation extraction"
+          ],
+          "confidence": 92
+        },
+        {
+          "questionNumber": 2,
+          "questionText": "What is overfitting in machine learning and how is it prevented?",
+          "idealAnswer": "Overfitting occurs when a machine learning model learns the training data, including the noise and details, too well, such that it performs poorly on unseen validation data. It can be prevented using techniques like regularization (L1/L2), dropout in neural networks, cross-validation, simplifying the model, or using early stopping.",
+          "studentAnswer": "Overfitting means the AI gets too smart on its practice data but fails when tested in the real world. We prevent it with early stopping.",
+          "similarity": 78,
+          "marks": 3.5,
+          "maxMarks": 5,
+          "feedback": "Correct conceptual description of overfitting and mentions early stopping. Could include more preventions (e.g., regularization, dropout).",
+          "missingPoints": [
+            "regularization",
+            "dropout",
+            "cross-validation"
+          ],
+          "confidence": 90
+        },
+        {
+          "questionNumber": 3,
+          "questionText": "Define Backpropagation and describe its function in neural networks.",
+          "idealAnswer": "Backpropagation is short for 'backward propagation of errors.' It is an algorithm used in training neural networks to calculate the gradient of the loss function with respect to the network's weights. It propagates the error from the output layer backwards through the layers to update weights via gradient descent, enabling learning.",
+          "studentAnswer": "Backprop is when the error is distributed backwards to improve accuracy.",
+          "similarity": 70,
+          "marks": 2.5,
+          "maxMarks": 5,
+          "feedback": "Brief, but lacks explanation of gradient calculation, weights, and the role of gradient descent.",
+          "missingPoints": [
+            "calculating gradient of loss function",
+            "updating connection weights",
+            "gradient descent relation"
+          ],
+          "confidence": 91
+        }
+      ],
+      "createdAt": "2026-05-26T15:20:31.606Z",
+      "updatedAt": "2026-05-26T15:20:31.606Z"
+    },
+    {
+      "id": "eval-3",
+      "studentId": "stud-103",
+      "studentName": "Raj Patel",
+      "rollNumber": "PHY-2026-003",
+      "examName": "AI & Neural Networks Midterm",
+      "subject": "Computer Science",
+      "answerKeyId": "key-1",
+      "totalScore": 6,
+      "maxScore": 15,
+      "grade": "D",
+      "aiConfidence": 89,
+      "reviewed": false,
+      "questions": [
+        {
+          "questionNumber": 1,
+          "questionText": "Explain deep learning and how it differs from traditional machine learning.",
+          "idealAnswer": "Deep learning is a subset of machine learning based on artificial neural networks with multiple layers (deep neural networks). The core difference is that deep learning models automatically extract features and representations from raw data, bypassing manual feature engineering, whereas traditional machine learning relies on handcrafted features designed by humans.",
+          "studentAnswer": "Deep learning uses computers to do complex mathematics, while machine learning is the simple stuff like excel sheets.",
+          "similarity": 30,
+          "marks": 1.5,
+          "maxMarks": 5,
+          "feedback": "Inaccurate distinction. Both are mathematical and excel is not ML. Please review definitions of feature extraction and deep architectures.",
+          "missingPoints": [
+            "neural networks layers",
+            "feature engineering differential",
+            "automatic feature extraction"
+          ],
+          "confidence": 88
+        },
+        {
+          "questionNumber": 2,
+          "questionText": "What is overfitting in machine learning and how is it prevented?",
+          "idealAnswer": "Overfitting occurs when a machine learning model learns the training data, including the noise and details, too well, such that it performs poorly on unseen validation data. It can be prevented using techniques like regularization (L1/L2), dropout in neural networks, cross-validation, simplifying the model, or using early stopping.",
+          "studentAnswer": "Overfitting happens when a model is trained too much and fits perfectly. We prevent it by cutting down training data.",
+          "similarity": 60,
+          "marks": 2.5,
+          "maxMarks": 5,
+          "feedback": "Correct on fitting training data but 'cutting down training data' is not the primary way to prevent it, and can actually make overfitting worse if not enough data is left. Explain regularization, dropout, or validation sets instead.",
+          "missingPoints": [
+            "proper validation sets",
+            "dropout / regularization",
+            "cross-validation"
+          ],
+          "confidence": 89
+        },
+        {
+          "questionNumber": 3,
+          "questionText": "Define Backpropagation and describe its function in neural networks.",
+          "idealAnswer": "Backpropagation is short for 'backward propagation of errors.' It is an algorithm used in training neural networks to calculate the gradient of the loss function with respect to the network's weights. It propagates the error from the output layer backwards through the layers to update weights via gradient descent, enabling learning.",
+          "studentAnswer": "I do not remember neural network equations.",
+          "similarity": 0,
+          "marks": 0,
+          "maxMarks": 5,
+          "feedback": "No attempt to explain or define backpropagation.",
+          "missingPoints": [
+            "concept definition",
+            "backward movement of error",
+            "weight updates"
+          ],
+          "confidence": 90
+        }
+      ],
+      "createdAt": "2026-05-23T15:20:31.606Z",
+      "updatedAt": "2026-05-23T15:20:31.606Z"
+    },
+    {
+      "id": "eval-4",
+      "studentId": "stud-104",
+      "studentName": "Aisha Diallo",
+      "rollNumber": "PHY-2026-004",
+      "examName": "Introductory Physics",
+      "subject": "Physics",
+      "answerKeyId": "key-2",
+      "totalScore": 10,
+      "maxScore": 10,
+      "grade": "A+",
+      "aiConfidence": 98,
+      "reviewed": true,
+      "teacherComments": "Flawless physics evaluation. Outstanding!",
+      "questions": [
+        {
+          "questionNumber": 1,
+          "questionText": "State Newton's Second Law of Motion and provide its formula.",
+          "idealAnswer": "Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. The standard mathematical formula is F = ma (Force equals mass times acceleration).",
+          "studentAnswer": "Newton's 2nd Law states that accelerating an object depends on the net force and its physical mass. The force is mass multiplied by acceleration: Force = m * a.",
+          "similarity": 98,
+          "marks": 5,
+          "maxMarks": 5,
+          "feedback": "Superb answer. Clearly states the law and cites F = m * a.",
+          "missingPoints": [],
+          "confidence": 99
+        },
+        {
+          "questionNumber": 2,
+          "questionText": "Describe the conservation of energy principle.",
+          "idealAnswer": "The law of conservation of energy states that energy cannot be created or destroyed, only transformed from one form to another. The total energy in any closed system remains constant.",
+          "studentAnswer": "Energy cannot be destroyed. It also cannot be created from scratch. It only changes forms, like potential converting to kinetic. Total energy is always conserved in a isolated system.",
+          "similarity": 99,
+          "marks": 5,
+          "maxMarks": 5,
+          "feedback": "Excellent. Accurate description of energy transformation and conservation laws.",
+          "missingPoints": [],
+          "confidence": 98
+        }
+      ],
+      "createdAt": "2026-05-27T15:20:31.606Z",
+      "updatedAt": "2026-05-27T15:20:31.606Z"
+    }
+  ]
+}

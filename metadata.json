@@ -1,0 +1,6 @@
+{
+  "name": "EvalMind AI",
+  "description": "AI-powered Answer Sheet Comparison and Evaluation Platform for teachers to compare, assess, and mark student written answer sheets side-by-side with answer keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
